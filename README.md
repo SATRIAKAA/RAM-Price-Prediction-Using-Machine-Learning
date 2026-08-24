@@ -30,7 +30,7 @@ The main objectives of this project are:
 
 ## Dataset
 
-The dataset contains 10,000 observations and 28 variables.
+The dataset contains 10,000 observations and 28 variables. or you can get data on: https://www.kaggle.com/datasets/moaz1911/ultimate-memory-crisis-hardware-market-dynamics
 
 ### Main Feature Categories
 
